@@ -1,0 +1,7 @@
+Step #,Task,Account Type,Owner,Status,Notes
+1,Open Claude Code welcome screen,Any,,To Do,
+2,Choose login method,Subscription / Console,,To Do,Pick based on billing preference
+3,Complete sign-in (email/SSO/2FA),Chosen method,,To Do,
+4,Confirm workspace/project,Console (if used),,To Do,
+5,Verify access to Claude Code features,Any,,To Do,
+6,Resolve errors (permissions/SSO),Any,,To Do,
